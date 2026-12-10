@@ -110,8 +110,11 @@
                             </div>
                         </div>
 
-                        <div class="add-cart">
+                        <div class="add-cart d-flex flex-wrap align-items-center">
                             <button type="submit" class="cmn-btn cart-add-btn" data-id="{{ $product->id }}">@lang('Add To Cart')</button>
+                            <button type="button" class="mediru-chat-seller-btn" data-product-id="{{ $product->id }}">
+                                <i class="las la-comments"></i> @lang('Chat Seller')
+                            </button>
                         </div>
                     </div>
 

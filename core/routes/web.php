@@ -79,6 +79,12 @@ Route::namespace('Admin')->prefix('admin')->name('admin.')->group(function () {
         Route::post('header-sliders/update/{id?}', 'HeaderSliderController@update')->name('header-sliders.update');
         Route::post('header-sliders/status/{id?}', 'HeaderSliderController@toggleStatus')->name('header-sliders.status');
         Route::post('header-sliders/delete/{id?}', 'HeaderSliderController@destroy')->name('header-sliders.delete');
+
+        // Product Chat Inbox (Shopee-style)
+        Route::get('chat', 'ProductChatController@index')->name('chat.index');
+        Route::get('chat/list', 'ProductChatController@listChats')->name('chat.list');
+        Route::get('chat/{id}/messages', 'ProductChatController@messages')->name('chat.messages');
+        Route::post('chat/{id}/reply', 'ProductChatController@reply')->name('chat.reply');
         Route::get('profile', 'AdminController@profile')->name('profile');
         Route::post('profile', 'AdminController@profileUpdate')->name('profile.update');
         Route::get('password', 'AdminController@password')->name('password');
@@ -392,6 +398,12 @@ Route::name('user.')->prefix('user')->group(function () {
             Route::get('order/{order_number}', 'OrderController@orderDetails')->name('order');
             Route::get('product_review', 'UserController@productsReview')->name('product.to_review');
             Route::post('product_review/add', 'UserController@addReview')->name('product.review');
+
+            // Product Chat (Shopee-style)
+            Route::get('chat/list', 'ProductChatController@listChats')->name('chat.list');
+            Route::post('chat/start', 'ProductChatController@startOrGet')->name('chat.start');
+            Route::get('chat/{id}/messages', 'ProductChatController@messages')->name('chat.messages');
+            Route::post('chat/{id}/send', 'ProductChatController@send')->name('chat.send');
 
         });
     });

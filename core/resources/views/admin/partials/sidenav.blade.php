@@ -29,6 +29,18 @@
                     </a>
                 </li>
 
+                <li class="nav-item">
+                    <a href="{{ route('admin.chat.index') }}" class="nav-link {{ menuActive('admin.chat.*') }}">
+                        <i class="nav-icon las la-comments"></i>
+                        <p>
+                            @lang('Customer Chat')
+                            @if(!empty($unread_chat_count) && $unread_chat_count > 0)
+                                <span class="nav-badge badge text-bg-danger">{{ $unread_chat_count }}</span>
+                            @endif
+                        </p>
+                    </a>
+                </li>
+
                 {{-- Customers --}}
                 @php $customersActive = menuActive('admin.users*'); @endphp
                 <li class="nav-item {{ $customersActive ? 'menu-open' : '' }}">

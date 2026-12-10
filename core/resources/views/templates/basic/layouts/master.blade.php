@@ -566,6 +566,7 @@
     @stack('script-lib')
         @include($activeTemplate.'partials.notify')
     @stack('script')
+    @include($activeTemplate.'partials.chat_widget')
 </body>
 </html>
 

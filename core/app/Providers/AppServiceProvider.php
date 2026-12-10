@@ -49,7 +49,8 @@ class AppServiceProvider extends ServiceProvider
 
                 'pending_orders_count'          => \App\Order::where('status', 0)->where('payment_status',  '!=' ,0)->count(),
                 'processing_orders_count'       => \App\Order::where('status', 1)->where('payment_status','!=', 0)->count(),
-                'dispatched_orders_count'       => \App\Order::where('status', 2)->where('payment_status','!=', 0)->count()
+                'dispatched_orders_count'       => \App\Order::where('status', 2)->where('payment_status','!=', 0)->count(),
+                'unread_chat_count'             => \Illuminate\Support\Facades\Schema::hasTable('product_chats') ? \App\ProductChat::sum('unread_admin') : 0
             ]);
         });
 
