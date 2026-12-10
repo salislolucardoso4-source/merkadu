@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="158 42 186 176" width="186" height="176" role="img" aria-label="MEDIRU Icon">
+  <defs>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE047" />
+      <stop offset="55%" stop-color="#FDB813" />
+      <stop offset="100%" stop-color="#F2851D" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8CC63F" />
+      <stop offset="55%" stop-color="#399E46" />
+      <stop offset="100%" stop-color="#146B36" />
+    </linearGradient>
+    <linearGradient id="greenDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6EB43F" />
+      <stop offset="100%" stop-color="#1C7A3D" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1C7A3D" />
+      <stop offset="55%" stop-color="#4AA946" />
+      <stop offset="100%" stop-color="#92CB44" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C355D" />
+      <stop offset="55%" stop-color="#1565A8" />
+      <stop offset="100%" stop-color="#29ABE2" />
+    </linearGradient>
+    <linearGradient id="bluePhone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E73B8" />
+      <stop offset="100%" stop-color="#0E3B68" />
+    </linearGradient>
+    <clipPath id="emblemClip">
+      <circle cx="246" cy="132" r="78" />
+    </clipPath>
+  </defs>
+
+  <g id="emblem">
+    <g fill="#F6A81B">
+      <polygon points="234,54 238,67 230,67" transform="rotate(-58 234 114)" />
+      <polygon points="234,54 238,67 230,67" transform="rotate(-40 234 114)" />
+      <polygon points="234,54 238,67 230,67" transform="rotate(-22 234 114)" />
+      <polygon points="234,54 238,67 230,67" transform="rotate(-4 234 114)" />
+      <polygon points="234,54 238,67 230,67" transform="rotate(14 234 114)" />
+      <polygon points="234,54 238,67 230,67" transform="rotate(32 234 114)" />
+      <polygon points="234,54 238,67 230,67" transform="rotate(50 234 114)" />
+    </g>
+    <circle cx="234" cy="114" r="36" fill="url(#sunGrad)" />
+    <g clip-path="url(#emblemClip)">
+      <path d="M 218 136 Q 268 102 332 126 L 332 180 L 218 180 Z" fill="url(#greenDark)" />
+      <path d="M 162 118 Q 204 102 262 138 L 262 215 L 162 215 Z" fill="url(#greenGrad)" />
+      <path d="M 166 128 Q 202 120 242 142" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 166 142 Q 198 136 232 154" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 168 157 Q 194 152 220 166" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 178 212 Q 212 152 288 122 L 302 128 Q 228 164 206 216 Z" fill="#FFFFFF" />
+      <path d="M 184 214 Q 214 156 286 126 L 292 132 Q 226 164 206 214 Z" fill="url(#greenGrad)" />
+      <path d="M 206 215 Q 230 164 292 132 L 335 125 L 335 220 Z" fill="#FFFFFF" />
+      <g stroke="url(#blueGrad)" stroke-width="3.2" stroke-linecap="round">
+        <line x1="215" y1="186" x2="246" y2="162" />
+        <line x1="215" y1="186" x2="242" y2="206" />
+        <line x1="215" y1="186" x2="270" y2="180" />
+        <line x1="246" y1="162" x2="270" y2="180" />
+        <line x1="246" y1="162" x2="282" y2="146" />
+        <line x1="270" y1="180" x2="242" y2="206" />
+        <line x1="270" y1="180" x2="286" y2="206" />
+        <line x1="270" y1="180" x2="310" y2="174" />
+        <line x1="242" y1="206" x2="286" y2="206" />
+        <line x1="286" y1="206" x2="310" y2="174" />
+        <line x1="310" y1="174" x2="326" y2="142" />
+      </g>
+      <g fill="url(#blueGrad)">
+        <circle cx="215" cy="186" r="5" />
+        <circle cx="246" cy="162" r="6" />
+        <circle cx="270" cy="180" r="6.5" />
+        <circle cx="242" cy="206" r="5" />
+        <circle cx="286" cy="206" r="5.5" />
+        <circle cx="310" cy="174" r="5.5" />
+        <circle cx="282" cy="146" r="5" />
+      </g>
+    </g>
+    <path d="M 196 70 A 81 81 0 0 0 218 206 A 75 75 0 0 1 196 70 Z" fill="url(#greenGrad)" />
+    <path d="M 218 206 A 79 79 0 0 0 322 108" fill="none" stroke="url(#blueGrad)" stroke-width="5.5" stroke-linecap="round" />
+    <g id="smartphone">
+      <rect x="272" y="83" width="58" height="92" rx="11" fill="#FFFFFF" />
+      <rect x="276" y="87" width="50" height="84" rx="8" fill="url(#bluePhone)" />
+      <rect x="294" y="92" width="14" height="2.4" rx="1.2" fill="#FFFFFF" />
+      <rect x="281" y="98" width="40" height="58" rx="2.5" fill="#FFFFFF" />
+      <circle cx="301" cy="163" r="3.2" fill="#FFFFFF" />
+      <g stroke="#0E3E6F" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 287 115 L 292 115 L 295.5 132 L 311 132 L 314 119 L 293.5 119" />
+        <line x1="295" y1="125.5" x2="312.5" y2="125.5" stroke-width="1.8" />
+        <line x1="299.5" y1="119" x2="300.5" y2="132" stroke-width="1.8" />
+        <line x1="306.5" y1="119" x2="305.5" y2="132" stroke-width="1.8" />
+        <path d="M 295.5 132 L 294.5 136 L 311.5 136" stroke-width="2" />
+      </g>
+      <circle cx="297.5" cy="140.5" r="2.3" fill="#0E3E6F" />
+      <circle cx="308.5" cy="140.5" r="2.3" fill="#0E3E6F" />
+    </g>
+    <g id="leaves">
+      <path d="M 299 84 C 284 82, 274 68, 276 50 C 292 54, 302 66, 299 84 Z" fill="url(#leafGrad)" />
+      <path d="M 298 82 Q 288 68 281 56" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+      <path d="M 301 87 C 300 66, 314 48, 338 45 C 338 68, 322 84, 301 87 Z" fill="url(#leafGrad)" />
+      <path d="M 301 86 Q 314 66 330 52" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M 301 89 L 301 81" stroke="#1C7A3D" stroke-width="3.2" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.backup
+core/.env
+core/.env.backup
+core/storage/*.key
+/install/
+
+# Dependencies
+/node_modules
+/core/node_modules
+/core/vendor
+
+# Laravel runtime caches, sessions & logs
+/core/storage/logs/*.log
+/core/storage/framework/cache/data/*
+/core/storage/framework/sessions/*
+!/core/storage/framework/sessions/.gitignore
+/core/storage/framework/views/*.php
+/core/public/hot
+/core/public/storage
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
